@@ -1,0 +1,39 @@
+﻿=== DETECTION RESULTS ===
+Total: 68 items
+
+python : Traceback (most recent 
+call last):
+At line:1 char:1
++ python "d:\Projects\Office 
+Work\Automate 
+Formeting\test_full_pipeline ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~
+    + CategoryInfo          : Not 
+   Specified: (Traceback (most r  
+  ecent call last)::String) [],   
+  RemoteException
+    + FullyQualifiedErrorId : Nat 
+   iveCommandError
+ 
+  File "d:\Projects\Office 
+Work\Automate 
+Formeting\test_full_pipeline.py", 
+line 16, in <module>
+    print(f"[{i:02d}] 
+{c['style']:<12} | 
+{c['raw_text'][:60]}")
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\encodings
+\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(i
+nput,self.errors,encoding_table)[0
+]
+           ~~~~~~~~~~~~~~~~~~~~~^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' 
+codec can't encode character 
+'\U0001f4d8' in position 20: 
+character maps to <undefined>

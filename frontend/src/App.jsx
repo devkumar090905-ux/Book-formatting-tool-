@@ -6,6 +6,7 @@ function App() {
   const [file, setFile] = useState(null);
   const [fontSize, setFontSize] = useState(12);
   const [margin, setMargin] = useState(25);
+  const [generateIndex, setGenerateIndex] = useState(true);
   const [status, setStatus] = useState('idle'); // idle, uploading, processing, success, error
   const [error, setError] = useState(null);
 
@@ -26,6 +27,7 @@ function App() {
     formData.append('font_size', fontSize);
     formData.append('margin', margin);
     formData.append('mode', mode);
+    formData.append('generate_index', generateIndex);
 
     const apiUrl = '/api/format';
 
@@ -151,6 +153,17 @@ function App() {
               value={margin} 
               onChange={(e) => setMargin(parseInt(e.target.value))} 
             />
+          </div>
+
+          <div className="setting-item checkbox-item" onClick={() => setGenerateIndex(!generateIndex)}>
+            <input 
+              type="checkbox" 
+              id="generateIndex" 
+              checked={generateIndex} 
+              onChange={(e) => setGenerateIndex(e.target.checked)}
+              onClick={(e) => e.stopPropagation()}
+            />
+            <label htmlFor="generateIndex">Include Index (Table of Contents)</label>
           </div>
 
           <div style={{ display: 'flex', gap: '10px', flexDirection: 'column' }}>

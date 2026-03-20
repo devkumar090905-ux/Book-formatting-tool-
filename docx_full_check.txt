@@ -1,0 +1,83 @@
+FILE: d:\Projects\Office Work\Automate Formeting\book text\📘 उड़ने की इजाज़त मत माँगो.docx
+Total paragraphs: 78
+
+#    STYLE                     BOLD   SZ    TEXT
+----------------------------------------------------------------------------------------------------
+0    Normal                    True   23.0  📘 उड़ने की इजाज़त मत माँगो
+1    Normal                    True   17.0  पंख तुम्हारे हैं और आसमान किसी एक का नहीं
+2    Normal                    True   13.0  (LGBTQ सशक्तिकरण, स्वीकृति और नेतृत्व की यात्रा)
+3    Normal                    False  12.0  
+4    Normal                    True   13.0  अध्याय 1 – “मैं अलग हूँ” से “मैं पर्याप्त हूँ” तक
+5    Normal                    False  0     आत्म-संदेह की शुरुआत
+6    Normal                    False  0     समाज के लेबल
+7    Normal                    False  0     आंतरिक संघर्ष
+8    Normal                    False  0     शर्म से सम्मान तक
+9    Normal                    False  0     वास्तविक LGBTQIA+ अनुभव
+10   Normal                    True   13.0  अध्याय 2 – छुपी हुई पहचान का दर्द
+11   Normal                    False  0     दोहरी ज़िंदगी
+12   Normal                    False  0     परिवार का डर
+13   Normal                    False  0     सार्वजनिक बनाम निजी व्यक्तित्व
+14   Normal                    False  0     मानसिक स्वास्थ्य प्रभाव
+15   Normal                    True   13.0  अध्याय 3 – कमिंग आउट: डर या मुक्ति?
+16   Normal                    False  0     सही समय चुनना
+17   Normal                    False  0     सुरक्षित रणनीति
+18   Normal                    False  0     परिवार की प्रतिक्रिया
+19   Normal                    False  0     सपोर्ट सिस्टम बनाना
+20   Normal                    True   13.0  अध्याय 4 – आत्म-स्वीकृति की शक्ति
+21   Normal                    False  0     आंतरिक समलैंगिकता-विरोध (आत्म-अस्वीकृति)     (Internalized Homophobia)
+22   Normal                    True   0     शर्म और अपराधबोध           (Shame और Guilt)
+23   Normal                    False  0     चिंता और अवसाद                (Anxiety और Depression)
+24   Normal                    False  0     आत्म-स्वीकृति के अभ्यास      (self-acceptance practices)
+25   Normal                    False  0     आत्म-प्रेम
+26   Normal                    False  0     उपचार और आत्म-चिकित्सा की यात्रा  (healing journey)
+27   Normal                    False  12.0  
+28   Normal                    True   13.0  अध्याय 5 – समाज की दीवारें
+29   Normal                    False  0     सांस्कृतिक प्रतिरोध
+30   Normal                    False  0     धार्मिक तर्क
+31   Normal                    False  0     रूढ़िवादी सोच
+32   Normal                    False  0     
+33   Normal                    True   13.0  अध्याय 6 – कानून और गरिमा
+34   Normal                    False  0     Section 377 का अंत
+35   Normal                    False  0     Supreme Court of India का 2018 निर्णय
+36   Normal                    False  0     गरिमा और निजता का अधिकार
+37   Normal                    False  0     वर्तमान कानूनी चुनौतियाँ
+38   Normal                    True   13.0  अध्याय 7 – ट्रांस अधिकार और वास्तविकता
+39   Normal                    False  0     ट्रांसजेंडर व्यक्तियों (अधिकारों का संरक्षण) अधिनियम, 2019 Transgender Persons (Protection
+40   Normal                    False  0     पहचान प्रमाणन की जटिलता
+41   Normal                    False  0     रोजगार और शिक्षा चुनौतियाँ
+42   Normal                    False  0     सुधार की ज़रूरत
+43   Normal                    True   13.0  अध्याय 8 – मानसिक स्वास्थ्य की सुरक्षा
+44   Normal                    False  0     डिप्रेशन और एंग्जायटी
+45   Normal                    False  0     आत्महत्या का जोखिम
+46   Normal                    False  0     काउंसलिंग
+47   Normal                    False  0     सुरक्षित स्थान   (safe spaces)
+48   Normal                    False  12.0  
+49   Normal                    False  0     
+50   Normal                    True   13.0  अध्याय 9 –  समुदाय प्रेम और रिश्ते की शक्ति
+51   Normal                    False  0     समान संबंध
+52   Normal                    False  0     सामाजिक दबाव
+53   Normal                    False  0     दीर्घकालिक प्रतिबद्धता
+54   Normal                    False  0     विवाह समानता बहस
+55   Normal                    False  0     Pride movement
+56   Normal                    False  0     support groups
+57   Normal                    False  0     डिजिटल activism
+58   Normal                    True   13.0  अपनी कहानी की ताकत
+59   Normal                    False  0     personal storytelling
+60   Normal                    False  0     shame to strength
+61   Normal                    False  0     सार्वजनिक बोलना
+62   Normal                    False  12.0  
+63   Normal                    False  0     
+64   Normal                    True   13.0  अध्याय 10. रोल मॉडल, मीडिया और नैरेटिव बदलना
+65   Normal                    False  0     कला, खेल, राजनीति में LGBTQIA+ चेहरे
+66   Normal                    False  0     visibility की ताकत
+67   Normal                    False  0     फिल्मों की भूमिका
+68   Normal                    False  0     OTT और representation
+69   Normal                    False  0     सोशल मीडिया अभियान
+70   Normal                    False  0     
+71   Normal                    True   13.0  अध्याय 11.– अंतिम संदेश: इजाज़त मत माँगो
+72   Normal                    False  0     अपनी जगह खुद बनाओ
+73   Normal                    False  0     अपनी पहचान पर गर्व करो
+74   Normal                    False  0     डर से आज़ादी
+75   Normal                    False  0     आसमान साझा है
+76   Normal                    False  12.0  
+77   Normal                    False  0     

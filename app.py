@@ -32,7 +32,8 @@ async def format_book(
     font_name: str = Form("Inter"),
     margin: int = Form(25),
     line_spacing: float = Form(1.5),
-    mode: str = Form("full") # "full" or "index"
+    mode: str = Form("full"), # "full" or "index"
+    generate_index: bool = Form(True)
 ):
     # 1. Save uploaded file
     file_id = str(uuid.uuid4())
@@ -71,7 +72,9 @@ async def format_book(
             engine.add_text(content)
             
         # Add indexing (TOC) before final save
-        engine.add_toc()
+        if generate_index or mode == "index":
+            engine.add_toc()
+
         IOHandler.save_pdf(
             engine.get_pdf(), 
             output_path, 

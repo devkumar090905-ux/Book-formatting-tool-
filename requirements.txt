@@ -1,8 +1,7 @@
-fpdf2
+reportlab
 markdown
 python-docx
 fastapi
 uvicorn
 python-multipart
-uharfbuzz
 pypdf
